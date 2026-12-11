@@ -1,0 +1,22 @@
+.body {
+    height: 1500px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.inner {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+#body_layout {
+    background-color: #f5ebdc;
+
+    font-family: 'YeogiOttaeJalnan';
+}
